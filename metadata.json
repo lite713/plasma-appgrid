@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "lite713"
+            }
+        ],
+        "Category": "Application Launchers",
+        "Description": "A GNOME Overview–style application grid launcher for KDE Plasma",
+        "Description[zh_CN]": "为 KDE Plasma 提供的 GNOME 概览风格应用网格启动器",
+        "Icon": "start-here-kde",
+        "Id": "org.kde.plasma.appgrid",
+        "License": "GPL-2.0-or-later",
+        "Name": "App Grid",
+        "Name[zh_CN]": "应用网格",
+        "Version": "0.3.1",
+        "Website": "https://github.com/lite713/plasma-appgrid"
+    },
+    "X-Plasma-API-Minimum-Version": "6.2",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ]
+}

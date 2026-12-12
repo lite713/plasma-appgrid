@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Panel button icon -->
+    <entry name="icon" type="String">
+      <default>start-here-kde</default>
+    </entry>
+    <entry name="useCustomButtonImage" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="customButtonImage" type="String">
+      <default></default>
+    </entry>
+
+    <!-- Whether application names are shown under the icons -->
+    <entry name="powerButtonStyle" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="showLabels" type="Bool">
+      <default>true</default>
+    </entry>
+
+    <!-- User-created folders, stored as JSON: [{"id","name","apps":[...]}] -->
+    <entry name="folders" type="String">
+      <default>[]</default>
+    </entry>
+
+    <!-- Manual grid order: JSON array of application ids, cells the folders
+         do not occupy; empty means fall back to alphabetical -->
+    <entry name="gridOrder" type="String">
+      <default>[]</default>
+    </entry>
+
+    <!-- Grid density; 0 means automatic -->
+    <entry name="columns" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="rows" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="folderColumns" type="Int">
+      <default>5</default>
+    </entry>
+    <entry name="folderRows" type="Int">
+      <default>3</default>
+    </entry>
+
+    <!-- Background glass amount in percent: 0 = solid, 100 = fully transparent -->
+    <entry name="backgroundOpacity" type="Int">
+      <default>50</default>
+    </entry>
+
+    <!-- Whether the dashboard fades in when opened -->
+    <entry name="enableAnimations" type="Bool">
+      <default>true</default>
+    </entry>
+
+  </group>
+</kcfg>

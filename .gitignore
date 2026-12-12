@@ -1,0 +1,8 @@
+*.qm
+build/
+CMakeLists.txt.user
+*.kdev4
+sync/build/
+*.o
+*.so
+sync/build/
